@@ -1,0 +1,26 @@
+/* Cor de fundo da página */
+body {
+    background: #f4f6f9;
+}
+
+/* Container centralizado */
+.todo-container {
+    max-width: 600px;
+    margin: 50px auto;
+}
+
+/* Estilo para tarefa concluída */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Destaca botão de filtro ativo */
+.filters button.active {
+    font-weight: bold;
+}
+
+/* Evita clique direto no ícone */
+.btn i {
+    pointer-events: none;
+}
