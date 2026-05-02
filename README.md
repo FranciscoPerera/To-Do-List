@@ -4,12 +4,6 @@ Aplicação web de lista de tarefas (To Do List) moderna, desenvolvida com **HTM
 
 ---
 
-## Demonstração
-
-> Projeto simples, leve e funcional que pode ser aberto diretamente no navegador.
-
----
-
 ## Objetivo
 
 Este projeto foi desenvolvido com o objetivo de:
